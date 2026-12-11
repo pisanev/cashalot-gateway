@@ -1,0 +1,20 @@
+services:
+  db:
+    image: postgres:14.3
+    restart: always
+    shm_size: 128mb
+    container_name: postgres_db
+    environment:
+      - POSTGRES_PASSWORD=cashalot
+      - POSTGRES_USER=dilovod
+      - POSTGRES_DB=cashalot_gateway
+    volumes:
+      - .//postgres/db_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+  adminer:
+    image: adminer
+    restart: always
+    ports:
+      - "8080:8080"
+

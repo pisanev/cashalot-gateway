@@ -1,0 +1,109 @@
+entrepreneurs:
+
+  "1115000000001001":
+
+    name: "ФОП Іванов"
+
+    tax_system:
+
+      vat_enabled: false
+
+    fiscal_number_rro: "4000000001"
+
+    cashier:
+
+      code: "1"
+
+      name: "Основний касир"
+
+    cashalot:
+
+      directory: "C:\\Cashalot\\FOP1"
+
+      certificate:
+
+        path: "C:\\Keys\\FOP1"
+
+        password_env: "FOP1_CERT_PASSWORD"
+
+    payments:
+
+      "1110500000001005":
+
+        type: cash
+
+        name: "Готівка"
+
+      "1110500000001006":
+
+        type: card
+
+        name: "Банківська картка"
+
+    tax_mapping:
+
+      "1105800000000035": "Б"
+
+
+
+  "1115000000001002":
+
+    name: "ТОВ Ромашка"
+
+    tax_system:
+
+      vat_enabled: true
+
+    fiscal_number_rro: "4000000002"
+
+    cashier:
+
+      code: "1"
+
+      name: "Основний касир"
+
+    cashalot:
+
+      directory: "C:\\Cashalot\\VAT"
+
+      certificate:
+
+        path: "C:\\Keys\\VAT"
+
+        password_env: "VAT_CERT_PASSWORD"
+
+    payments:
+
+      "1110500000002001":
+
+        type: cash
+
+        name: "Готівка"
+
+      "1110500000002002":
+
+        type: card
+
+        name: "Банківська картка"
+
+      "1110500000002003":
+
+        type: credit
+
+        name: "Кредит"
+
+      "1110500000002004":
+
+        type: prepayment
+
+        name: "Передплата"
+
+    tax_mapping:
+
+      "1105800000000023": "А"
+
+      "1105800000000024": "В"
+
+      "1105800000000033": "Г"
+
+      "1105800000000035": "Б"
